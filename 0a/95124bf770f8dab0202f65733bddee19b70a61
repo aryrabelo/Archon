@@ -1,0 +1,24 @@
+packages/core/src/orchestrator/orchestrator-agent.ts
+  s_b958cbb212acf8::t_f1bf2ca7a03a86 1023-1025
+  s_b958cbb212acf8::t_55ee56964c8487 2024
+  s_b958cbb212acf8::t_a64234b909b148 2047,2053
+packages/core/src/orchestrator/orchestrator-agent.test.ts
+  s_b958cbb212acf8::t_205ed44d4eaa82 2607-2610
+  s_b958cbb212acf8::t_1b4fdffb5656b1 2580-2606,2611-2612
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "0a95124bf770f8dab0202f65733bddee19b70a61",
+  "prompts": {},
+  "sessions": {
+    "s_b958cbb212acf8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a28ac59c-de3f-4cf4-a61a-59ab6c62908d",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Ary Rabelo <aryrabelo@gmail.com>"
+    }
+  }
+}
